@@ -1,4 +1,4 @@
-Day 31 : Functions, lists, and dictionaries
+## Day 31 : Functions, lists, and dictionaries
 Date: Nov 26, 2026
 
 
