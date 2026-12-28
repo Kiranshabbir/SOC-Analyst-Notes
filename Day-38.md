@@ -8,7 +8,7 @@ Date: December 28, 2026
 
 ## 2. What I did
 I captured 18,508 packets of live traffic on my Kali VM (interface eth0) while browsing, then tested four display filters and compared the results:
-- `ip.addr == 10.0.2.15` (my own VM's IP) → 18,505 packets (100.0%) — almost everything, since nearly all traffic is to or from my own machine
+- `ip.addr == 10.9.6.10`  → 18,505 packets (100.0%) — almost everything, since nearly all traffic is to or from my own machine
 - `tcp.port == 443` → 5,959 packets (32.2%) — all the encrypted HTTPS/TLS traffic
 - `dns` → 195 packets (1.1%) — including a query for `ads.mozilla.org`
 - `http` → 2 packets (0.0%) — a GET request to `detectportal.firefox.com` for `/success.txt?ipv4`, answered with `HTTP/1.1 200 OK`
